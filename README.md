@@ -6,8 +6,6 @@
 
 I build open-source offensive security and vulnerability research tooling. Over 5+ years of corporate consulting and 14+ years of hands-on offensive security work, I have delivered 400+ enterprise penetration tests and adversary simulations and discovered 100+ zero-day vulnerabilities across critical infrastructure, enterprise software, and open-source ecosystems.
 
-**Building now:** [mcpbait](https://github.com/jankesec/mcpbait) — adversarial testing for MCP clients and AI agents · [macharden](https://github.com/jankesec/macharden) — macOS security audit and hardening engine
-
 ---
 
 ### Focus Areas
