@@ -31,8 +31,8 @@ I build open-source offensive security and vulnerability research tooling. Over 
 
 ### Ecosystem Contributions & Disclosures
 
-- **OWASP Foundation:** 10 merged pull requests — [Web Security Testing Guide (6)](https://github.com/OWASP/wstg/pulls?q=is%3Apr+author%3Ajankesec+is%3Amerged), [Cheat Sheet Series (2)](https://github.com/OWASP/CheatSheetSeries/pulls?q=is%3Apr+author%3Ajankesec+is%3Amerged), and [API Security Project (2)](https://github.com/OWASP/API-Security/pulls?q=is%3Apr+author%3Ajankesec+is%3Amerged).
-- **Open Source Security Tooling:** 5 merged pull requests — [Metasploit Framework (2)](https://github.com/rapid7/metasploit-framework/pulls?q=is%3Apr+author%3Ajankesec+is%3Amerged), [Aqua Security Trivy (1)](https://github.com/aquasecurity/trivy/pulls?q=is%3Apr+author%3Ajankesec+is%3Amerged), and [ProjectDiscovery Nuclei Templates (2)](https://github.com/projectdiscovery/nuclei-templates/pulls?q=is%3Apr+author%3Ajankesec+is%3Amerged).
+- **OWASP Foundation:**  [Web Security Testing Guide (6)](https://github.com/OWASP/wstg/pulls?q=is%3Apr+author%3Ajankesec+is%3Amerged), [Cheat Sheet Series (2)](https://github.com/OWASP/CheatSheetSeries/pulls?q=is%3Apr+author%3Ajankesec+is%3Amerged), and [API Security Project (2)](https://github.com/OWASP/API-Security/pulls?q=is%3Apr+author%3Ajankesec+is%3Amerged).
+- **Open Source Security Tooling:** [Metasploit Framework (2)](https://github.com/rapid7/metasploit-framework/pulls?q=is%3Apr+author%3Ajankesec+is%3Amerged), [Aqua Security Trivy (1)](https://github.com/aquasecurity/trivy/pulls?q=is%3Apr+author%3Ajankesec+is%3Amerged), and [ProjectDiscovery Nuclei Templates (2)](https://github.com/projectdiscovery/nuclei-templates/pulls?q=is%3Apr+author%3Ajankesec+is%3Amerged).
 - **Vulnerability Research & Disclosures:** Credited author of [multiple CVEs](https://jankesec.com/cves/) across open-source packages, enterprise software, and network appliances (tracked via GitHub CNA / GHSA, NVD, and TR-CERT), alongside a coordinated disclosure track record across global bug bounty programs.
 
 ---
